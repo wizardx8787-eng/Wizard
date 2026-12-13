@@ -1,0 +1,7 @@
+python-telegram-bot>=20,<23
+Pillow
+gTTS
+qrcode[pil]
+pypdf
+deep-translator
+aiohttp
